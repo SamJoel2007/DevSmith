@@ -1,0 +1,17 @@
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\bin\Debug\net10.0-windows\DevSmith.exe
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\bin\Debug\net10.0-windows\DevSmith.deps.json
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\bin\Debug\net10.0-windows\DevSmith.runtimeconfig.json
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\bin\Debug\net10.0-windows\DevSmith.dll
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\bin\Debug\net10.0-windows\DevSmith.pdb
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\DevSmith.DevSmith.resources
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\DevSmith.csproj.GenerateResource.cache
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\DevSmith.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\DevSmith.AssemblyInfoInputs.cache
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\DevSmith.AssemblyInfo.cs
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\DevSmith.csproj.CoreCompileInputs.cache
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\DevSmith.dll
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\refint\DevSmith.dll
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\DevSmith.pdb
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\DevSmith.genruntimeconfig.cache
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\ref\DevSmith.dll
+C:\Users\Sam\Desktop\Sam\My Projects\DevSmith\obj\Debug\net10.0-windows\DevSmith.Properties.Resources.resources
