@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\Sam\\Desktop\\Sam\\My Projects\\DevSmith\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{72FEDADA-E17B-42B8-85C6-77D940D37025}|DevSmith.csproj|c:\\users\\sam\\desktop\\sam\\my projects\\devsmith\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{72FEDADA-E17B-42B8-85C6-77D940D37025}|DevSmith.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{C81E76A2-462A-9F74-62AF-5484A24A7B95}|DevSmith.csproj|c:\\users\\sam\\desktop\\sam\\my projects\\devsmith\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{C81E76A2-462A-9F74-62AF-5484A24A7B95}|DevSmith.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{72FEDADA-E17B-42B8-85C6-77D940D37025}|DevSmith.csproj|c:\\users\\sam\\desktop\\sam\\my projects\\devsmith\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{72FEDADA-E17B-42B8-85C6-77D940D37025}|DevSmith.csproj|C:\\Users\\Sam\\Desktop\\Sam\\My Projects\\DevSmith\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{72FEDADA-E17B-42B8-85C6-77D940D37025}|DevSmith.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C81E76A2-462A-9F74-62AF-5484A24A7B95}|DevSmith.csproj|c:\\users\\sam\\desktop\\sam\\my projects\\devsmith\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C81E76A2-462A-9F74-62AF-5484A24A7B95}|DevSmith.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -23,12 +27,24 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Sam\\Desktop\\Sam\\My Projects\\DevSmith\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Sam\\Desktop\\Sam\\My Projects\\DevSmith\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T05:43:11.976Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\Sam\\Desktop\\Sam\\My Projects\\DevSmith\\Form1.cs",
               "RelativeDocumentMoniker": "Form1.cs",
               "ToolTip": "C:\\Users\\Sam\\Desktop\\Sam\\My Projects\\DevSmith\\Form1.cs",
               "RelativeToolTip": "Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAABkAAAAAAAAAAAA/wC8AAAA/AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-12T13:47:26.037Z",
               "EditorCaption": ""
@@ -42,8 +58,7 @@
               "ToolTip": "C:\\Users\\Sam\\Desktop\\Sam\\My Projects\\DevSmith\\Form1.cs [Design]",
               "RelativeToolTip": "Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-12T13:46:08.141Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-06-12T13:46:08.141Z"
             }
           ]
         }
